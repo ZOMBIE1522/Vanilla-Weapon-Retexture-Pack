@@ -1,0 +1,1397 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<types>
+	<type name="MD_VSS">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_ak101_fear">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_ak101_greenskull">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_ak101_japan">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_ak101_japan_ninja">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_ak101_jdm">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_ak101_greendragon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="aks74u_co_PINK">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_aks74u_dragons">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_aks74u_fear">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_aks74u_greenbones">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_aks74u_japan">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_aks74u_JDM">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_aks74u_ninja">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_aks74u_REDBULLS">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz527_dragons">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz527_fear">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz527_greenbones">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz527_japan">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz527_JDM">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz527_ninja">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz550_NINJA">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz550_REDDRAGONS">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz550_DRAGONSJAPAN">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz550_FEAR">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_cz550_greendbones">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_famas_jdm">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_famas_greenbones">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_famas_fear">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_famas_dragon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_famas_ninja">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_famas_japan">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_m4_ninja">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_m4_japan">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_m4_greenbones">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_m4_sakura">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_m4_fear">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_m4_dragon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_svd_dragons">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_svd_fear">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_svd_greenbones">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_svd_japan">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_svd_jdm">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_svd_ninja">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_MEllow">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_01">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_02">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_03">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_04">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_05">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_06">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_07">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_08">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_VSS_09">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_AKM_blue01">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_cats01">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_co_greenbone">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_dragon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_lion">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_neon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_ninja">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_samurai">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_skullinfire">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_snake">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_toxicskull">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_vulkan">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_whitescar">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_akm_whitescardragon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_AKM_01">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_sks_dragon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_sks">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_SKS_dragons">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_SKS_skullred">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossintertis">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossinsnake_">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossinskullgreen">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossinraccoons">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossinpigiiess">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossinminecraft">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossinflame">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_mossindragon">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+	<type name="MD_Magnum_01">
+		<nominal>6</nominal>
+		<lifetime>28800</lifetime>
+		<restock>1800</restock>
+		<min>2</min>
+		<quantmin>100</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="weapons"/>
+		<tag name="ground"/>
+		<usage name="Military"/>
+		<usage name="Police"/>
+		<usage name="Prison"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
+	</type>
+</types>
